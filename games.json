@@ -43,6 +43,10 @@
             "hosted": "celestepico8",
             "name": "Celeste Pico 8 version"
         },
+                        {
+            "hosted": "CS1.6/",
+            "name": "counter strike 1.6"
+        },
                 {
             "hosted": "CSS/",
             "name": "counter strike source"
