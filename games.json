@@ -148,6 +148,14 @@
             "name": "half life"
         },
         {
+            "hosted": "HalfLifeAzureSheep_Data",
+            "name": "half life Azure Sheep"
+        },
+        {
+            "hosted": "HalfLifeDeltaParticles_Data",
+            "name": "half life Delta Particles"
+        },
+        {
             "hosted": "HalfLifeBlueShift_Data",
             "name": "half life Blue Shift"
         },
@@ -170,10 +178,6 @@
                 {
             "hosted": "mcsm",
             "name": "Minecraft Story Mode"
-        },
-        {
-            "hosted": "Eaglercraft-26.1.2.html",
-            "name": "Minecraft 26.1.2"
         },
         {
             "hosted": "aether/",
