@@ -63,6 +63,10 @@
             "hosted": "doodle-jump",
             "name": "Doodle Jump"
         },
+                {
+            "hosted": "DDLC",
+            "name": "Doki Doki Literature Club "
+        },
         {
             "hosted": "drivemad",
             "name": "Drive Mad"
@@ -72,35 +76,35 @@
             "name": "Flying Gorilla"
         },
         {
-            "hosted": "/fnaf/1",
+            "hosted": "fnaf/1",
             "name": "fnaf 1"
         },
         {
-            "hosted": "/fnaf/2",
+            "hosted": "fnaf/2",
             "name": "fnaf 2"
         },
         {
-            "hosted": "/fnaf/3",
+            "hosted": "fnaf/3",
             "name": "fnaf 3"
         },
         {
-            "hosted": "/fnaf/4",
+            "hosted": "fnaf/4",
             "name": "fnaf 4"
         },
         {
-            "hosted": "/fnaf/ps",
+            "hosted": "fnaf/ps",
             "name": "fnaf pizzeria simulator"
         },
         {
-            "hosted": "/fnaf/sl",
+            "hosted": "fnaf/sl",
             "name": "fnaf sister location"
         },
         {
-            "hosted": "/fnaf/ucn",
+            "hosted": "fnaf/ucn",
             "name": "fnaf ultimate custom night"
         },
         {
-            "hosted": "/fnaf/w",
+            "hosted": "fnaf/w",
             "name": "fnaf world"
         },
         {

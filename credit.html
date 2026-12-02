@@ -33,12 +33,44 @@
     </script>
     <link rel="stylesheet" href="/style.css">
 </head>
+<script>
+var xhttp = new XMLHttpRequest();
+xhttp.onreadystatechange = function() {
+    if (this.readyState == 4 && this.status == 200) {
+       var projects = JSON.parse(xhttp.responseText);
+	   var index = document.getElementById("games")
+	   index.innerHTML = "";
+	   
+	   projects.forEach((project) => {
+		   var downloadElem = document.createElement("a");
+		   downloadElem.href = project.hosted;
+		   downloadElem.target = "_blank";
+		   
+		   var divElem = document.createElement("div");
+		   divElem.classList.add("games");
+		   
+
+		   var nameElem = document.createElement("div");
+      nameElem.classList.add("games_name");
+		   nameElem.innerText = project.say;
+
+		   
+		   divElem.appendChild(nameElem);
+		   downloadElem.appendChild(divElem);
+		   index.appendChild(downloadElem);
+		   
+
+	   })
+    }
+};
+xhttp.open("GET", "https://cdn.jsdelivr.net/gh/rickroll2222/rickroll2222.github.io@main/credit.json", true);
+xhttp.send();
+  </script>
+
 <body>
     <div class="container">
-        some games are from <p><a href="https://github.com/3kh0"><span style="color:#1F51FF;">3kh0</span></a></h1></p>
-		        some games are from <p><a href="https://wasm.rip/"><span style="color:#1F51FF;">wasm.rip</span></a></h1></p>
-
-    </div>
-
-</body>
+        		<div id="games">
+			<p>Loading</p>
+		</div>
+<body>
 </html>
