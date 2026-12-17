@@ -115,13 +115,22 @@
             "hosted": "gd/",
             "name": "geometry dash"
         },
-        {
-            "hosted": "geometry dash bloodbath",
-            "name": "geometry dash bloodbath"
-        },
+
         {
             "hosted": "geometry dash lite",
             "name": "geometry dash lite"
+        },
+        {
+            "hosted": "geometrydash-meltdown",
+            "name": "geometry dash meltdown"
+        },
+        {
+            "hosted": "geometrydash-subzero",
+            "name": "geometry dash subzero"
+        },
+        {
+            "hosted": "geometrydash-world",
+            "name": "geometry dash world"
         },
         {
             "hosted": "geometry jump",
@@ -271,6 +280,12 @@
             "hosted": "smb-remastered",
             "name": "Super Mario Bros remastered"
         },
+
+        {
+            "hosted": "shrek-kart/",
+            "name": "shrek kart"
+        },
+
         {
             "hosted": "terraria",
             "name": "Terraria"
@@ -298,5 +313,8 @@
         {
             "hosted": "worlds-hardest-game-2/index.html",
             "name": "Worlds hardest game 2"
+        },
+            "hosted": "wheresmywater",
+            "name": "Where's My Water"
         }
 ]
